@@ -12,7 +12,7 @@ https://www.biopelletmachines.com/helical-gearbox/
 - select suitable materials and safety factors
 
 
-**CAD modelling and manufacturing **
+**CAD modelling and manufacturing**
 - Model every component in SolidWorks.
 - Create the complete assembly
 - Generate detailed manufacturing drawings
